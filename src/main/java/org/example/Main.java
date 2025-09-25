@@ -39,7 +39,7 @@ public class Main {
        // System.out.println(Employee.nextEmployeeId); //Error ->PRIVATE
         // (secret)protected -> private, sett skillnaden, nekar åtkomst
 
-
+        System.out.println("This is written in master branch");
 
     }
 }
