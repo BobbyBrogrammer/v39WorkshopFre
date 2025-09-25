@@ -40,6 +40,6 @@ public class Main {
         // (secret)protected -> private, sett skillnaden, nekar åtkomst
 
 
-
+        System.out.println("Hello Branch!");
     }
 }
