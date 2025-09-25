@@ -41,5 +41,8 @@ public class Main {
 
 
         System.out.println("Hello Branch!");
+        Person person = new Customer(name, 2021);
+        int felaktig = "String";
+        double = 'Fem';
     }
 }
